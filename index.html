@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalender Kegiatan Media WIIBS 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .event-list-item {
+            border-left-width: 4px;
+        }
+        .text-xxs {
+            font-size: 0.65rem;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+    <div class="bg-white text-gray-800 rounded-2xl shadow-xl p-6 md:p-10 w-full max-w-4xl">
+        <!-- Header Section -->
+        <header class="text-center mb-8">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-indigo-600">Kegiatan Media WIIBS 2025</h1>
+            <p class="text-gray-500 mt-2 text-sm md:text-base">Kalender Kegiatan Bulan Agustus</p>
+        </header>
+
+        <!-- Calendar Section -->
+        <div class="calendar-container">
+            <table class="w-full text-center border-collapse table-fixed border border-gray-300">
+                <!-- Days of the week header -->
+                <thead>
+                    <tr class="bg-gray-200 text-gray-600">
+                        <th class="py-3 px-1 md:px-3 text-xs md:text-base font-semibold border-b border-gray-300 text-orange-600">Senin</th>
+                        <th class="py-3 px-1 md:px-3 text-xs md:text-base font-semibold border-b border-gray-300 text-orange-600">Selasa</th>
+                        <th class="py-3 px-1 md:px-3 text-xs md:text-base font-semibold border-b border-gray-300 text-orange-600">Rabu</th>
+                        <th class="py-3 px-1 md:px-3 text-xs md:text-base font-semibold border-b border-gray-300 text-orange-600">Kamis</th>
+                        <th class="py-3 px-1 md:px-3 text-xs md:text-base font-semibold border-b border-gray-300 text-green-600">Jumat</th>
+                        <th class="py-3 px-1 md:px-3 text-xs md:text-base font-semibold border-b border-gray-300 text-blue-600">Sabtu</th>
+                        <th class="py-3 px-1 md:px-3 text-xs md:text-base font-semibold border-b border-gray-300 text-red-600">Minggu</th>
+                    </tr>
+                </thead>
+                <!-- Calendar dates and events -->
+                <tbody>
+                    <!-- Week 1: August 2025 starts on a Friday -->
+                    <tr>
+                        <td class="py-4 border border-gray-300 text-gray-400"></td>
+                        <td class="py-4 border border-gray-300 text-gray-400"></td>
+                        <td class="py-4 border border-gray-300 text-gray-400"></td>
+                        <td class="py-4 border border-gray-300 text-gray-400"></td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">1</span>
+                            <!-- Events for Aug 1 -->
+                            <div class="mt-2 bg-purple-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Dokumen Kurikulum</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Santri Baru</p>
+                                <p class="text-gray-100 text-xxs">Konten</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">2</span>
+                            <!-- Events for Aug 2 -->
+                            <div class="mt-2 bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Wafifest Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Wafifest Banat</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">3</span>
+                            <!-- Events for Aug 3 -->
+                            <div class="mt-2 bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">UIM - Farel Fauzan</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Wafifest Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <!-- Week 2 -->
+                    <tr>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">4</span>
+                            <!-- Events for Aug 4 -->
+                            <div class="mt-2 bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Wafifest Dukungan Anies</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Wafifest Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">5</span>
+                            <!-- Events for Aug 5 -->
+                            <div class="mt-2 bg-orange-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">MQKN</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Wafifest</p>
+                                <p class="text-gray-100 text-xxs">Konten</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Final Wafifest Banat</p>
+                                <p class="text-gray-100 text-xxs">Streaming</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Wafifest Banat</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Berbagi Aset Wafifest Banat</p>
+                                <p class="text-gray-100 text-xxs">Managament Filing</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">6</span>
+                            <!-- Event for Aug 6 -->
+                            <div class="mt-2 bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Wafifest</p>
+                                <p class="text-gray-100 text-xxs">Konten</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Wafifest Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">7</span>
+                            <!-- Events for Aug 7 -->
+                            <div class="mt-2 bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Schoters</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Wafifest Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Berbagi Aset Wafifest Banin</p>
+                                <p class="text-gray-100 text-xxs">Managament Filing</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">8</span>
+                            <!-- Events for Aug 8 -->
+                            <div class="mt-2 bg-orange-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">MQKN</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-yellow-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Wafifest</p>
+                                <p class="text-gray-100 text-xxs">Konten</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Akun Socmed</p>
+                                <p class="text-gray-100 text-xxs">Managament Filing</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">9</span>
+                            <!-- Events for Aug 9 -->
+                            <div class="mt-2 bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Roadshow PPMI Madinah</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Schoters Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Schoters Banat</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Tasmi' Santri</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">10</span>
+                            <!-- Events for Aug 10 -->
+                            <div class="mt-2 bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Gerbang Depan</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-cyan-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Reuni IKAAFI</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <!-- Week 3 -->
+                    <tr>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">11</span>
+                            <!-- Events for Aug 11 -->
+                            <div class="mt-2 bg-zinc-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Santri</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-rose-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Pegawai</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">12</span>
+                            <!-- Events for Aug 12 -->
+                            <div class="mt-2 bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Penjengukan Santri</p>
+                                <p class="text-gray-100 text-xxs">Konten</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Pelepasan Alumni</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">13</span>
+                            <!-- Events for Aug 13 -->
+                            <div class="mt-2 bg-lime-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Komunitas Belajar Guru</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Momen Penjengukan</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">14</span>
+                            <!-- Events for Aug 14 -->
+                            <div class="mt-2 bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">IUM - M. Naufal Ilmi</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">IUM - Hanifuz Zidan</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Prince Sattam Univ</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Taibah University</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">IUM - Pasha Ardhena</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">15</span>
+                            <!-- Events for Aug 15 -->
+                            <div class="mt-2 bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Brosur Promosi</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Promosi Agustusan</p>
+                                <p class="text-gray-100 text-xxs">Konten</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">16</span>
+                            <!-- Event for Aug 16 -->
+                            <div class="mt-2 bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">HUT RI 80</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">17</span>
+                            <!-- Events for Aug 17 -->
+                            <div class="mt-2 bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">HUT RI 80</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">HUT RI 80</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-orange-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Anggota pasukan 8 HUT RI 80</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">HUT RI 80</p>
+                                <p class="text-gray-100 text-xxs">Konten</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <!-- Week 4 -->
+                    <tr>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">18</span>
+                            <!-- Event for Aug 18 -->
+                            <div class="mt-2 bg-yellow-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Lomba</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">19</span>
+                            <!-- Events for Aug 19 -->
+                            <div class="mt-2 bg-red-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">SDTQ</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Kajian Syaikh Abdul Aziz</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-yellow-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Lomba</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-lime-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Komunitas Belajar Guru</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Kajian Syaikh Abdul Aziz</p>
+                                <p class="text-gray-100 text-xxs">Streaming</p>
+                            </div>
+                            <div class="bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Kajian Syaikh Abdul Aziz</p>
+                                <p class="text-gray-100 text-xxs">Streaming</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">20</span>
+                            <!-- Events for Aug 20 -->
+                            <div class="mt-2 bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Masjid Al-Kuwait</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-cyan-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">LDKS Banin</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-cyan-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">LDKS Banat</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Kampus Swasta Favorit</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Kajian Syaikh Abdul Aziz</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-yellow-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Lomba</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-yellow-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Lomba</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">21</span>
+                            <!-- Events for Aug 21 -->
+                            <div class="mt-2 bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Pembagian Scope of Wrok</p>
+                                <p class="text-gray-100 text-xxs">Keputusan</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Penyampaian Posisi & Jobdesk</p>
+                                <p class="text-gray-100 text-xxs">Keputusan</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Rules Dokumentasi</p>
+                                <p class="text-gray-100 text-xxs">Keputusan</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Rules Streaming</p>
+                                <p class="text-gray-100 text-xxs">Keputusan</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Rules Order/Request</p>
+                                <p class="text-gray-100 text-xxs">Keputusan</p>
+                            </div>
+                            <div class="bg-orange-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">ID Card Santri Baru Banat</p>
+                                <p class="text-gray-100 text-xxs">Penyetakan</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">22</span>
+                            <!-- Event for Aug 22 -->
+                            <div class="mt-2 bg-orange-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Olimpiade Bahasa Arab</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-indigo-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Post Islami</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">23</span>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">24</span>
+                            <!-- Events for Aug 24 -->
+                            <div class="mt-2 bg-teal-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Murajaah Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-teal-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Murajaah Banat</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-red-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Banin</p>
+                                <p class="text-gray-100 text-xxs">Editing & BC</p>
+                            </div>
+                            <div class="bg-red-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Banat</p>
+                                <p class="text-gray-100 text-xxs">Editing & BC</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <!-- Week 5 -->
+                    <tr>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">25</span>
+                            <!-- Events for Aug 25 -->
+                            <div class="mt-2 bg-cyan-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">LDKS Banin</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-sky-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Dosen Fisika ITB</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-sky-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">ANBK 2025</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                            <div class="bg-cyan-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">LDKS Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-sky-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Penguatan Santri Kelas IX</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">26</span>
+                            <!-- Events for Aug 26 -->
+                            <div class="mt-2 bg-pink-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Kamar Asrama Santri E</p>
+                                <p class="text-gray-100 text-xxs">Desain</p>
+                            </div>
+                            <div class="bg-zinc-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">ID Card Santri Banat</p>
+                                <p class="text-gray-100 text-xxs">Editing</p>
+                            </div>
+                            <div class="bg-yellow-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">Native Speaker</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">27</span>
+                            <!-- Events for Aug 27 -->
+                            <div class="mt-2 bg-cyan-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight mb-1">
+                                <p class="font-semibold">LDKS Banin</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                            <div class="bg-cyan-600 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">LDKS Banat</p>
+                                <p class="text-gray-100 text-xxs">Dokumentasi</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">28</span>
+                            <!-- Event for Aug 28 -->
+                            <div class="mt-2 bg-emerald-500 text-white text-xxs md:text-sm p-1 md:p-2 rounded-lg leading-tight">
+                                <p class="font-semibold">Pelepasan Alumni - Nailah</p>
+                                <p class="text-gray-100 text-xxs">Desain & Post</p>
+                            </div>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">29</span>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">30</span>
+                        </td>
+                        <td class="py-4 border border-gray-300 align-top">
+                            <span class="text-lg font-bold">31</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Event List Section -->
+        <div class="mt-12 w-full">
+            <h2 class="text-2xl font-bold text-indigo-600 mb-4">Daftar Kegiatan</h2>
+            <div class="space-y-4">
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">2-7 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | ALSO - Wafifest Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">2-5 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | ALSO - Wafifest Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-600">
+                    <p class="font-semibold text-gray-700">24 Agustus 2025</p>
+                    <p class="text-sm">Editing & BC | Murajaah - Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-600">
+                    <p class="font-semibold text-gray-700">24 Agustus 2025</p>
+                    <p class="text-sm">Editing & BC | Murajaah - Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-zinc-500">
+                    <p class="font-semibold text-gray-700">1-31 Agustus 2025</p>
+                    <p class="text-sm">Pemotretan | Admin - Pemotretan Santri Baru Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-500">
+                    <p class="font-semibold text-gray-700">1-31 Agustus 2025</p>
+                    <p class="text-sm">Managament Filing | Media - Penataan Aset</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-rose-500">
+                    <p class="font-semibold text-gray-700">1-31 Agustus 2026</p>
+                    <p class="text-sm">Penyetakan | Santri - ID Card Santri Penggantian</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">25-27 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Tarbiyah - LDKS Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">25-27 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Tarbiyah - LDKS Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-purple-600">
+                    <p class="font-semibold text-gray-700">1 Agustus 2025</p>
+                    <p class="text-sm">Desain | STIT - Dokumen Kurikulum</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">1 Agustus 2025</p>
+                    <p class="text-sm">Konten | Media - Santri Baru</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">3 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - UIM - Farel Fauzan</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">4 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | ALSO - Wafifest Dukungan Anies Baswedan</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-orange-500">
+                    <p class="font-semibold text-gray-700">5 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Santri - MQKN</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">5 Agustus 2025</p>
+                    <p class="text-sm">Konten | ALSO - Wafifest</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">5 Agustus 2025</p>
+                    <p class="text-sm">Streaming | ALSO - Final Wafifest Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">5 Agustus 2025</p>
+                    <p class="text-sm">Managament Filing | ALSO - Berbagi Aset Wafifest Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">6 Agustus 2025</p>
+                    <p class="text-sm">Konten | ALSO - Wafifest</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">7 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - Schoters</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">7 Agustus 2025</p>
+                    <p class="text-sm">Managament Filing | ALSO - Berbagi Aset Wafifest Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-orange-500">
+                    <p class="font-semibold text-gray-700">8 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Santri - MQKN</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-500">
+                    <p class="font-semibold text-gray-700">8 Agustus 2025</p>
+                    <p class="text-sm">Konten | ALSO - Wafifest</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">8 Agustus 2025</p>
+                    <p class="text-sm">Managament Filing | Media - Akun Socmed</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">9 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Biro Bekal - Roadshow PPMI Madinah</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">9 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Biro Bekal - Schoters Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">9 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Biro Bekal - Schoters Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">9 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Media - Tasmi' Santri</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">10 Agustus 2025</p>
+                    <p class="text-sm">Desain | Yayasan - Gerbang Depan</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-500">
+                    <p class="font-semibold text-gray-700">10 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | IKAAFI - Reuni IKAAFI</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-zinc-500">
+                    <p class="font-semibold text-gray-700">11 Agustus 2025</p>
+                    <p class="text-sm">Desain | Admin - Santri</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-rose-500">
+                    <p class="font-semibold text-gray-700">11 Agustus 2025</p>
+                    <p class="text-sm">Desain | HRD - Pegawai</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">12 Agustus 2025</p>
+                    <p class="text-sm">Konten | Media - Penjengukan Santri</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">12 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Biro Bekal - Pelepasan Alumni</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-lime-500">
+                    <p class="font-semibold text-gray-700">13 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Litbang - Komunitas Belajar guru</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">13 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Media - Momen Penjengukan</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">14 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - IUM - M. Naufal Ilmi</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">14 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - IUM - Hanifuz Zidan</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">14 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - Prince Sattam bin Abdul Aziz Univ - Teddy Setiawan</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">14 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - Taibah University - Nailah Ilmi</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">14 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - IUM - Pasha Ardhena Kusuma</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-500">
+                    <p class="font-semibold text-gray-700">15 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Marketing - Brosur Promosi</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-500">
+                    <p class="font-semibold text-gray-700">15 Agustus 2025</p>
+                    <p class="text-sm">Konten | Marketing - Promosi Agustusan</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">16 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Yayasan - HUT RI 80</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">17 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Yayasan - HUT RI 80</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">17 Agustus 2025</p>
+                    <p class="text-sm">Konten | Media - HUT RI 80</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">17 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Yayasan - HUT RI 80</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-orange-500">
+                    <p class="font-semibold text-gray-700">17 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Santri - Terpilih sebagai anggota pasukan 8 HUT RI 80</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-600">
+                    <p class="font-semibold text-gray-700">18 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | SDTQ - Lomba</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-600">
+                    <p class="font-semibold text-gray-700">19 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Murajaah - SDTQ</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">19 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Yayasan - Kajian Syaikh Abdul Aziz</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-600">
+                    <p class="font-semibold text-gray-700">19 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | SDTQ - Lomba</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-lime-500">
+                    <p class="font-semibold text-gray-700">19 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Litbang - Komunitas Belajar guru</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">19 Agustus 2025</p>
+                    <p class="text-sm">Streaming | Yayasan - Kajian Syaikh Abdul Aziz</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">19 Agustus 2025</p>
+                    <p class="text-sm">Streaming | Yayasan - Kajian Syaikh Abdul Aziz</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">20 Agustus 2025</p>
+                    <p class="text-sm">Desain | Yayasan - Masjid Al-Kuwait</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">20 Agustus 2025</p>
+                    <p class="text-sm">Desain | Tarbiyah - LDKS Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">20 Agustus 2025</p>
+                    <p class="text-sm">Desain | Tarbiyah - LDKS Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">20 Agustus 2025</p>
+                    <p class="text-sm">Desain | Biro Bekal - Kampus Swasta Favorit</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">20 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Yayasan - Kajian Syaikh Abdul Aziz bin Mabrouk Al-Ahmadi</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-600">
+                    <p class="font-semibold text-gray-700">20 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | SDTQ - Lomba</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">21 Agustus 2025</p>
+                    <p class="text-sm">Keputusan | Media - Pembagian Scope of Wrok</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">21 Agustus 2025</p>
+                    <p class="text-sm">Keputusan | Media - Penyampaian Posisi dan Jobdesk</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">21 Agustus 2025</p>
+                    <p class="text-sm">Keputusan | Media - Rules Dokumentasi</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">21 Agustus 2025</p>
+                    <p class="text-sm">Keputusan | Media - Rules Streaming</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">21 Agustus 2025</p>
+                    <p class="text-sm">Keputusan | Media - Rules Order/Request Support</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-orange-500">
+                    <p class="font-semibold text-gray-700">21 Agustus 2025</p>
+                    <p class="text-sm">Penyetakan | Santri - ID Card Santri Baru Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-orange-500">
+                    <p class="font-semibold text-gray-700">22 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Santri - M. Asyam Izdihar - Olimpiade Bahasa Arab</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-indigo-500">
+                    <p class="font-semibold text-gray-700">22 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Media - Post Islami</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-teal-500">
+                    <p class="font-semibold text-gray-700">24 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Kepengasuhan - Murajaah Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-teal-500">
+                    <p class="font-semibold text-gray-700">24 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Kepengasuhan - Murajaah Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-600">
+                    <p class="font-semibold text-gray-700">24 Agustus 2025</p>
+                    <p class="text-sm">Editing & BC | Murajaah - Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-red-600">
+                    <p class="font-semibold text-gray-700">24 Agustus 2025</p>
+                    <p class="text-sm">Editing & BC | Murajaah - Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">25 Agustus 2025</p>
+                    <p class="text-sm">Desain | Tarbiyah - LDKS Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-sky-500">
+                    <p class="font-semibold text-gray-700">25 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Kependidikan - Dosen Fisika ITB</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-sky-500">
+                    <p class="font-semibold text-gray-700">25 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Kependidikan - ANBK 2025</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">25 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Tarbiyah - LDKS Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-sky-500">
+                    <p class="font-semibold text-gray-700">25 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Kependidikan - Penguatan Santri Kelas IX</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-pink-500">
+                    <p class="font-semibold text-gray-700">26 Agustus 2025</p>
+                    <p class="text-sm">Desain | Yayasan - Kamar Asrama Santri Gedung E</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-zinc-500">
+                    <p class="font-semibold text-gray-700">26 Agustus 2025</p>
+                    <p class="text-sm">Editing | Admin - ID Card Santri Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-yellow-600">
+                    <p class="font-semibold text-gray-700">26 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | SDTQ - Native Speaker</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">27 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Tarbiyah - LDKS Banin</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-cyan-600">
+                    <p class="font-semibold text-gray-700">27 Agustus 2025</p>
+                    <p class="text-sm">Dokumentasi | Tarbiyah - LDKS Banat</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg event-list-item border-emerald-500">
+                    <p class="font-semibold text-gray-700">28 Agustus 2025</p>
+                    <p class="text-sm">Desain & Post | Biro Bekal - Pelepasan Alumni - Nailah Ilmi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
